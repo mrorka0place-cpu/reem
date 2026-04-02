@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لريم... من محمد المغربي</title>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@300;400;600&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      background: linear-gradient(135deg, #1a2a6c, #b21f1f, #fdbb2d);
+      background-size: 400% 400%;
+      animation: gradientBG 15s ease infinite;
+      min-height: 100vh;
+      font-family: 'Amiri', serif;
+      color: #333;
+      direction: rtl;
+      padding: 20px;
+    }
+    
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+    
+    .gold-frame {
+      background: linear-gradient(135deg, #ffd700, #ffed4e, #ffd700);
+      padding: 5px;
+      border-radius: 20px;
+      max-width: 800px;
+      margin: 20px auto;
+      box-shadow: 0 15px 35px rgba(0,0,0,0.3);
+    }
+    
+    .letter-paper {
+      background: linear-gradient(135deg, #fff9c4, #ffffff, #fff9c4);
+      padding: 40px;
+      border-radius: 15px;
+      font-family: 'Cairo', sans-serif;
+      line-height: 2;
+      text-align: center;
+      position: relative;
+      min-height: 90vh;
+    }
+    
+    .header {
+      font-family: 'Amiri', serif;
+      color: #b21f1f;
+      font-size: 2.8em;
+      margin-bottom: 30px;
+      text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+      position: relative;
+    }
+    
+    .header::after {
+      content: "🌹";
+      position: absolute;
+      bottom: -15px;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 2em;
+    }
+    
+    .content {
+      font-size: 1.3em;
+      color: #444;
+      margin: 30px 0;
+      text-align: justify;
+      padding: 0 20px;
+    }
+    
+    .signature {
+      font-family: 'Amiri', serif;
+      color: #b21f1f;
+      font-size: 2em;
+      margin-top: 40px;
+      text-align: left;
+      padding-right: 50px;
+    }
+    
+    .hearts {
+      display: flex;
+      justify-content: center;
+      gap: 15px;
+      margin: 30px 0;
+      font-size: 1.8em;
+      animation: float 3s ease-in-out infinite;
+    }
+    
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    
+    .ornament {
+      position: absolute;
+      font-size: 2em;
+      opacity: 0.3;
+    }
+    
+    .top-left { top: 20px; left: 20px; transform: rotate(-15deg); }
+    .top-right { top: 20px; right: 20px; transform: rotate(15deg); }
+    .bottom-left { bottom: 20px; left: 20px; transform: rotate(15deg); }
+    .bottom-right { bottom: 20px; right: 20px; transform: rotate(-15deg); }
+    
+    .highlight {
+      background: linear-gradient(120deg, #ffd700, #ffed4e);
+      padding: 2px 8px;
+      border-radius: 5px;
+      font-weight: bold;
+      color: #b21f1f;
+    }
+    
+    .poem {
+      font-family: 'Amiri', serif;
+      font-style: italic;
+      margin: 30px 0;
+      padding: 20px;
+      background: rgba(255, 215, 0, 0.1);
+      border-radius: 10px;
+      border-left: 3px solid #ffd700;
+    }
+    
+    .closing {
+      font-size: 1.4em;
+      color: #b21f1f;
+      font-weight: bold;
+      margin-top: 30px;
+    }
+    
+    @media (max-width: 600px) {
+      .letter-paper {
+        padding: 20px 15px;
+      }
+      .header {
+        font-size: 2em;
+      }
+      .content {
+        font-size: 1.1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="gold-frame">
+    <div class="letter-paper">
+      <div class="ornament top-left">✿</div>
+      <div class="ornament top-right">✿</div>
+      <div class="ornament bottom-left">✿</div>
+      <div class="ornament bottom-right">✿</div>
+      
+      <h1 class="header">لريم الحبيبة</h1>
+      
+      <div class="hearts">
+        <span>❤️</span>
+        <span>💛</span>
+        <span>❤️</span>
+        <span>💛</span>
+        <span>❤️</span>
+      </div>
+      
+      <div class="content">
+        <p>
+          حبيبتي ريم، التي تسكني قلبي من دون أن تعرف مدى عمق هذا الإسكان...
+        </p>
+        
+        <p>
+          كلما نظرت إلى السماء في المغرب، تذكرت عينيك... وكأنكِ نجمتان أضلت طريقها من مصر فوجدتا في قلبي موطناً.
+        </p>
+        
+        <p>
+          تسعون ألف كيلومتر تفصل بيننا، لكن لا شيء يفصل بين قلوبنا. لأن الحب الحقيقي لا يعرف حدوداً جغرافية، ولا يخضع لقوانين الطيران أو التأشيرات.
+        </p>
+        
+        <div class="poem">
+          "من مصر جاءت ريحها<br>
+          إلى المغرب جاء قلبي<br>
+          والحب ما عرف حدوداً<br>
+          بين المغاربة والمصرية"
+        </div>
+        
+        <p>
+          أعرف أنكِ تتساءلين أحياناً: "لماذا محمد؟ ولماذا أنا؟" 
+          الإجابة بسيطة جداً: لأنكِ ريم... لأنكِ المرأة التي جعلتني أؤمن بأن هناك جمالاً لا يُوصف، وحكماً لا يُفهم إلا بالقلب.
+        </p>
+        
+        <p>
+          تذكرت أول مرة سمعت فيها صوتك عبر الهاتف... كان صوتاً ناعماً كالشاي المغربي، حاراً كحب المغاربة، وعميقاً كتاريخ مصر العريق.
+        </p>
+        
+        <p>
+          كل يوم في المغرب، أستيقظ وأقول لنفسي: "ريم في مصر الآن..." 
+          وأبتسم، لأن مجرد معرفة أنكِ تتنفسين نفس الهواء الذي أحلم به يجعلني أشعر بأن العالم أصبح أصغر.
+        </p>
+        
+        <p>
+          أحياناً أتخيل لو أنBorders بين البلدان كانت مجرد خطوط على الخرائط... 
+          لكنت سافرت إلى مصر على جناح حمامة، ولقطعت التسعين ألف كيلومتر في ثوانٍ من شدة حبي لكِ.
+        </p>
+        
+        <p>
+          تخيّلي معي لو أننا نجلس الآن في أحد مقاهي المعادي، نشرب الشاي المصري، ونتحدث عن أحلامنا... 
+          كيف كنت ستخبرينني عن طفولتك في مصر، وعن الأحلام التي تراودكِ في منتصف الليل؟
+        </p>
+        
+        <p>
+          أعرف أنكِ تحبين الشمس، لأنكِ مصريّة... ولكنني أحب الشمس أكثر منذ أن علمت أنها تشرق أيضاً في سماء مصر حيث أنتِ.
+        </p>
+        
+        <p>
+          في المغرب، نقول: "الحب أول ما يبتدأ يكبر، يبدأ يتعب"... 
+          ولكن حبي لكِ لا يتعب، بل ينمو مثل النخيل في الصحراء، قوياً ومستمراً، رغم البعد والظروف.
+        </p>
+        
+        <p>
+          تذكرت أول مرة قلت لي: "أنا بحبك"... 
+          كانت تلك اللحظة الأولى التي شعرت فيها أن اللغة العربية أصبحت أغلى اللغات عندي، لأنها حملت كلماتكِ الحلوة إلى قلبي.
+        </p>
+        
+        <p>
+          أحياناً أتصور لو أن التاريخ كتب حكايتنا... 
+          لكانت قصة حب لا تُنسى، بين مغربي تعلم يحب من خلال أمثال بلاده، ومصرية تعلمته معنى العمق من خلال تاريخ بلادها.
+        </p>
+        
+        <p>
+          تعرفين ما أجمل أن تكوني مصرية؟ 
+          أنكِ تحملين في دمكِ تاريخ الفراعنة، وثقافة الأجيال، وجمال النيل... 
+          وكل هذا جعلكِ امرأة لا تُقاوم، لا يمكن أن ينساها قلب أحبها.
+        </p>
+        
+        <p>
+          لو سألوني: "ما أعظم شيء في ريم؟" لكنت أجبت: 
+          "عظمتها في بساطتها، وجمالها في طبعها، وقوتها في هدوئها"... 
+          لأنكِ لا تحتاجين إلى زينة كثيرة لتكوني جميلة، فأنتِ الجمال ذاته.
+        </p>
+        
+        <p>
+          في المغرب، نقول: "الحب يخليك تطيح"... 
+          وحقاً، منذ أن أحببتكِ، أصبحت أطير في أفكاركِ، وأسقط في حلمكِ، وأعيش في عالم لا يوجد فيه سوى أنتِ.
+        </p>
+        
+        <p>
+          أحياناً أتخيل لو أننا نلتقي في القاهرة... 
+          كيف كنت ستأخذيني في جولة في الأهرامات، وت рассказыва لي عن تاريخها؟ 
+          وكيف كنت ستجعليّ أفهم معنى أن تكوني مصرية، وأن تكوني ريم؟
+        </p>
+        
+        <p>
+          تذكرت لحظة قلت لي: "أنا مش شايفة يوم من غيرك"... 
+          تلك اللحظة جعلتني أدرك أن كلماتكِ أصبحت جزءاً من حياتي، وأن غيابكِ أصبح حضوراً في قلبي.
+        </p>
+        
+        <p>
+          في المغرب، نقول: "الحب ما كيوخدش إجازة"... 
+          وهذا صحيح تماماً، لأن حبي لكِ مستمر، سواء كنتِ معي أم بعيدة، سواء في النهار أم في منتصف الليل.
+        </p>
+        
+        <p>
+          تعرفين ما أصعب شيء في هذا الحب؟ 
+          أنه لا يمكنني أن أحضنك الآن، ولا أن أ hôn يدكِ، ولا أن أخبركِ مباشرة: "أحبك" في أذنكِ... 
+          ولكنني أعرف أن هذا البُعد المؤقت سيصبح ذكرى جميلة عندما نلتقي.
+        </p>
+        
+        <p>
+          أحياناً أتخيل لو أن الزمن توقف... 
+          لكنت استفدت من كل ثانية لأفكر فيكِ، ولأكتب لكِ آلاف الكلمات التي لا تنتهي، 
+          كلمات لا تُكتب بالحبر، بل تُنقش في قلبي.
+        </p>
+        
+        <p>
+          تعرفين ما أعظم شيء فيكِ؟ 
+          أنكِ جعلتني أؤمن بأن الحب الحقيقي لا يحتاج إلى وجود جسدي، 
+          بل يحتاج فقط إلى قلب يحب، وروح تفهم معنى أن تكوني ريم.
+        </p>
+        
+        <p>
+          في المغرب، نقول: "الحب كيخليك تبدل"... 
+          وحقاً، منذ أن أحببتكِ، أصبحت أفضل، لأن حبي لكِ جعلني أرغب أن أكون достойاً من تحبني.
+        </p>
+        
+        <p>
+          أحياناً أتخيل لو أننا نكتب كتاباً معاً... 
+          لكانت فصوله مليئة بالحب، وبالحروف التي تبدأ بأسمائنا، 
+          وستكون القصة أجمل قصة حب بين مغربي ومصرية.
+        </p>
+        
+        <p>
+          تعرفين ما أجمل شيء في هذا الحب؟ 
+          أنه جعلني أحب مصر أكثر، لأنها موطنكِ... 
+          وأصبحت أتمنى أن أزور金字塔، ليس لأنها عجيبة، بل لأنها قريبة منكِ.
+        </p>
+        
+        <p>
+          في نهاية هذه الكلمات التي لا تنتهي، أريد أن أقول لكِ شيئاً بسيطاً ولكن عميقاً:
+        </p>
+        
+        <div class="poem">
+          "ريم في قلبي<br>
+          مثل النجمة في السماء<br>
+          تضيء دربي<br>
+          وتجعل البُعد مجرد رقم<br>
+          والحب حقيقة واحدة:<br>
+          أنكِ دائماً معي"
+        </div>
+        
+        <p class="closing">
+          حبي لكِ لا يُوصف، ولا يُحَدّ، ولا ينتهي... 
+          لأنه حب لا يعرف الحدود الجغرافية، 
+          ولا يخضع للزمن والمسافات.
+        </p>
+        
+        <p>
+          أنتِ ريم... وسأظل أحبكِ، 
+          حتى لو كان البُعد بيننا يمتد إلى ما لا نهاية.
+        </p>
+      </div>
+      
+      <div class="signature">
+        محمد المغربي<br>
+        الذي يحبكِ من قلبه<br>
+        رغم البُعد الكبير
+      </div>
+    </div>
+  </div>
+</body>
+</html>
